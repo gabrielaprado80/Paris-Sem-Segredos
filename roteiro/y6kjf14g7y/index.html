@@ -1225,53 +1225,58 @@ const ROTEIRO = {
       seChover: "Se a chuva aparecer, o Panthéon, a Citypharma e o Procope são cobertos, e o resto do trecho é de caminhada curta entre as paradas."
     },
     {
-      titulo: "Arco do Triunfo, Printemps, Normal, Angelina e Le Train Bleu",
+      titulo: "Printemps, Galeries Lafayette, Saint-Germain e Le Train Bleu",
       data: "domingo, 29/11",
-      bairro: "8º, 9º, 1º e 12º arrondissements",
+      bairro: "9º, 6º, 3º e 12º arrondissements",
       paradas: [
         {
-          hora: "10h",
-          titulo: "Arco do Triunfo",
-          texto: "Vídeo com o arco de fundo e a vista dos 12 bulevares que saem da Place Charles de Gaulle. É a única parada ao ar livre do dia, então se estiver chovendo forte, grave poucos minutos e siga.",
-          mapa: "Arc de Triomphe, Paris",
-          trajeto: { modo: "metro", linha: "6", texto: "Do Adagio até o Arco: linha 6 (direção Charles de Gaulle-Étoile) até a última estação, sem baldeação. Cerca de 20 minutos." }
-        },
-        {
-          hora: "11h30",
+          hora: "11h",
           titulo: "Printemps Haussmann",
           sub: "64 Bd Haussmann, 75009 Paris",
           texto: "Loja de departamento clássica de Paris, nota 4,7 com mais de 40 mil avaliações. Aos domingos abre às 11h e vai até as 20h. A cúpula de vidro do prédio histórico fica no último andar, de acesso gratuito, com a árvore de Natal gigante na época.",
           dica: "Subir até o último andar pela vista e pela cúpula, sem precisar comprar nada.",
           mapa: "Printemps Haussmann, 64 Bd Haussmann, Paris",
-          trajeto: { modo: "metro", linha: "RER A", texto: "Do Arco do Triunfo: na própria estação Charles de Gaulle-Étoile, RER A (direção Marne-la-Vallée-Chessy) até Auber, uma parada. Da estação, 6 minutos a pé até a Printemps." }
+          trajeto: { modo: "metro", linha: "7", texto: "Do Adagio até a Printemps: na estação Place d'Italie, linha 7 (direção Mairie de Saint-Ouen) direto até Chaussée d'Antin-La Fayette, sem baldeação. Cerca de 25 minutos." }
         },
         {
-          hora: "12h30",
-          titulo: "Normal",
-          sub: "109 Rue Saint-Lazare, 75009 Paris",
-          texto: "Loja de variedades com preços bem baixos. Essa unidade, perto da Gare Saint-Lazare, é a com maior quantidade de avaliações: nota 4,0 com mais de 1.200 avaliações. Aos domingos abre às 11h e fecha às 19h.",
-          mapa: "Normal, 109 Rue Saint-Lazare, Paris",
-          trajeto: { modo: "pe", texto: "Da Printemps até a Normal, cerca de 10 minutos a pé." }
+          hora: "12h",
+          titulo: "Galeries Lafayette Haussmann",
+          sub: "40 Bd Haussmann, 75009 Paris",
+          texto: "A rival histórica da Printemps, do outro lado da rua. Nota 4,5 com quase 99 mil avaliações. Aos domingos abre das 11h às 20h. A cúpula Art Nouveau de vidro colorido fica no andar térreo do prédio principal, e o terraço no último andar tem vista livre e gratuita para os telhados de Paris e para a Torre Eiffel ao longe. Na época de Natal, a árvore gigante suspensa embaixo da cúpula é o maior cartão-postal da loja.",
+          dica: "Olhar para cima assim que entrar pelo corpo principal: é o ângulo clássico da cúpula com a árvore de Natal.",
+          mapa: "Galeries Lafayette Haussmann, 40 Boulevard Haussmann, Paris",
+          trajeto: { modo: "pe", texto: "Da Printemps até a Lafayette, atravessando o Boulevard Haussmann, cerca de 3 minutos a pé." }
         },
         {
-          tipo: "refeicao",
           hora: "13h15",
-          titulo: "Almoço entre a Printemps e a Gare Saint-Lazare",
-          nota: "Três opções abertas aos domingos, na região das lojas.",
-          opcoes: [
-            { nome: "Brasserie Pastis", detalhe: "87 Bd Haussmann · 4,5 estrelas com mais de 4.800 avaliações · brasserie francesa", preco: "€€" },
-            { nome: "Lazare Paris", detalhe: "Rue Intérieure, dentro da Gare Saint-Lazare · 4,1 estrelas com mais de 3.100 avaliações · brasserie, abre às 11h45 aos domingos", preco: "€€" },
-            { nome: "Bleu Coupole - Printemps", detalhe: "56 Bd Haussmann, dentro da Printemps · 4,2 estrelas com 870 avaliações · restaurante sob a cúpula da loja", preco: "€€" }
-          ]
+          titulo: "Almoço: Le Relais de l'Entrecôte",
+          sub: "20 Rue Saint-Benoît, 75006 Paris",
+          texto: "A casa clássica do prato único: entrecôte com molho da casa (receita em segredo) e fritas com refil à vontade, sem cardápio para escolher, só o ponto da carne. Nota 4,2 com mais de 8.700 avaliações. Aos domingos funciona das 12h às 15h e das 18h30 às 23h.",
+          dica: "Não aceita reserva para poucas pessoas: costuma ter fila, mas ela anda rápido. Pedir a carne ao ponto puxado para mal passado, que é como a casa calibra o sabor do molho.",
+          mapa: "Le Relais de l'Entrecôte, 20 Rue Saint-Benoît, Paris",
+          trajeto: { modo: "metro", linha: "7, 4", texto: "Da Lafayette até Saint-Germain: na estação Chaussée d'Antin-La Fayette, linha 7 (direção Mairie d'Ivry) até Châtelet, baldeação para a linha 4 (direção Mairie de Montrouge) até Saint-Germain-des-Prés. Dali, poucos minutos a pé. Cerca de 30 minutos no total." }
         },
         {
           hora: "15h",
-          titulo: "Angelina",
-          sub: "226 Rue de Rivoli, 75001 Paris",
-          texto: "O chocolate quente mais famoso de Paris, servido quase como uma sopa de chocolate, de frente para o Jardin des Tuileries. Nota 4,3 com quase 19 mil avaliações. Abre das 8h às 20h todos os dias. Costuma ter fila.",
-          dica: "Pedir o chocolate quente clássico acompanhado do Mont-Blanc (doce de castanhas), o par mais pedido da casa.",
-          mapa: "Angelina, 226 Rue de Rivoli, Paris",
-          trajeto: { modo: "metro", linha: "12", texto: "Da Gare Saint-Lazare até Concorde: linha 12 (direção Mairie d'Issy), duas paradas, sem baldeação. Da estação, 7 minutos a pé até a Angelina." }
+          titulo: "Saint-Germain-des-Prés a pé",
+          texto: "Depois do almoço, uma caminhada mais tranquila que a do bairro ontem, voltada para os cantos menos óbvios do bairro: a Place de Furstenberg, uma pracinha minúscula e escondida atrás da igreja, com um único lampião no meio, favorita de fotógrafos; a Rue Jacob e a Rue Bonaparte, cheias de galerias de arte, antiquários e livrarias de livro raro; e a Cour du Commerce Saint-André, uma passagem coberta de pedras com cafés e um pedaço preservado da antiga muralha de Paris.",
+          imperdivelTitulo: "Cantos escondidos de Saint-Germain",
+          imperdivel: [
+            "Place de Furstenberg: a pracinha mais fotografada do bairro, a poucos passos da igreja, quase sempre vazia.",
+            "Rue Jacob e Rue Bonaparte: galerias de arte, antiquários e a livraria La Hune.",
+            "Cour du Commerce Saint-André: passagem coberta entre a Rue Saint-André des Arts e o Boulevard Saint-Germain, com um pedaço da muralha medieval embutido na parede de um dos cafés."
+          ],
+          mapa: "Place de Furstenberg, Paris",
+          trajeto: { modo: "pe", texto: "Do restaurante até a Place de Furstenberg, cerca de 3 minutos a pé." }
+        },
+        {
+          hora: "16h45",
+          titulo: "Sobremesa: Chez Janou",
+          sub: "2 Rue Roger Verlomme, 75003 Paris",
+          texto: "A mousse de chocolate servida numa panela enorme e repetida à vontade, o prato mais pedido da casa. Nota 4,3 com mais de 9.500 avaliações. Funciona direto das 8h30 até 2h da manhã, todos os dias.",
+          dica: "Dá pra pedir só a sobremesa no balcão/bar, sem reservar mesa de jantar completo.",
+          mapa: "Chez Janou, 2 Rue Roger Verlomme, Paris",
+          trajeto: { modo: "metro", linha: "4, 1", texto: "De Saint-Germain-des-Prés até o Marais: linha 4 (direção Porte de Clignancourt) até Châtelet, baldeação para a linha 1 (direção Château de Vincennes) até Saint-Paul. Dali, poucos minutos a pé. Cerca de 20 minutos no total." }
         },
         {
           hora: "noite",
@@ -1281,11 +1286,11 @@ const ROTEIRO = {
           ingresso: { texto: "Reservar pelo site do restaurante", url: "https://www.le-train-bleu.com" },
           dica: "O teto do salão principal é pintado à mão, vale chegar um pouco antes só pra gravar o espaço vazio.",
           mapa: "Le Train Bleu, Gare de Lyon, Paris",
-          trajeto: { modo: "metro", linha: "1", texto: "Da Angelina: 3 minutos a pé até a estação Tuileries, linha 1 (direção Château de Vincennes) até Gare de Lyon, sem baldeação. Cerca de 20 minutos." }
+          trajeto: { modo: "metro", linha: "1, 5", texto: "De Chez Janou até o jantar: a pé até Saint-Paul, linha 1 (direção Château de Vincennes) até Bastille, baldeação para a linha 5 (direção Place d'Italie) até Gare de Lyon, sem baldeação. Cerca de 20 minutos no total." }
         }
       ],
-      seSobrarEnergia: "Se amanhecer sem chuva, a Rue Crémieux, a rua de casinhas coloridas perto da Gare de Lyon, rende uma foto rápida antes do jantar. É uma rua residencial, então silêncio e educação com quem mora ali. Arrumar as malas com calma essa noite, já que amanhã é dia de check-out e trem para Estrasburgo.",
-      seChover: "Dia pensado para a chuva: Printemps, Normal, almoço e Angelina são todos cobertos, e só o Arco do Triunfo é ao ar livre."
+      seSobrarEnergia: "Arrumar as malas com calma essa noite, já que amanhã é dia de check-out e trem para Estrasburgo.",
+      seChover: "Dia pensado para a chuva: Printemps, Lafayette, o almoço e a sobremesa são todos cobertos. Só a caminhada por Saint-Germain fica ao ar livre, mas é curta e tem cafés para entrar a qualquer momento se a chuva apertar."
     },    {
       titulo: "Paris → Estrasburgo",
       data: "segunda, 30/11",
