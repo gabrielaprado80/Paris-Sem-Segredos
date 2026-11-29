@@ -1225,21 +1225,45 @@ const ROTEIRO = {
       seChover: "Se a chuva aparecer, o Panthéon, a Citypharma e o Procope são cobertos, e o resto do trecho é de caminhada curta entre as paradas."
     },
     {
-      titulo: "Printemps, Galeries Lafayette, Saint-Germain e Le Train Bleu",
+      titulo: "Saint-Germain, Printemps, Galeries Lafayette e Chez Janou",
       data: "domingo, 29/11",
-      bairro: "9º, 6º, 3º e 12º arrondissements",
+      bairro: "6º, 9º e 3º arrondissements",
       paradas: [
         {
-          hora: "11h",
-          titulo: "Printemps Haussmann",
-          sub: "64 Bd Haussmann, 75009 Paris",
-          texto: "Loja de departamento clássica de Paris, nota 4,7 com mais de 40 mil avaliações. Aos domingos abre às 11h e vai até as 20h. A cúpula de vidro do prédio histórico fica no último andar, de acesso gratuito, com a árvore de Natal gigante na época.",
-          dica: "Subir até o último andar pela vista e pela cúpula, sem precisar comprar nada.",
-          mapa: "Printemps Haussmann, 64 Bd Haussmann, Paris",
-          trajeto: { modo: "metro", linha: "7", texto: "Do Adagio até a Printemps: na estação Place d'Italie, linha 7 (direção Mairie de Saint-Ouen) direto até Chaussée d'Antin-La Fayette, sem baldeação. Cerca de 25 minutos." }
+          hora: "13h30",
+          titulo: "Saint-Germain-des-Prés a pé",
+          texto: "Enquanto o tempo está aberto, a caminhada completa pelo bairro, já que ontem não sobrou tempo pra ela: os clássicos e os cantos menos óbvios juntos. Começa na própria Église de Saint-Germain-des-Prés, a igreja mais antiga de Paris, com o Café de Flore e o Les Deux Magots lado a lado na praça da frente. Dali, descer o Boulevard Saint-Germain (que tem o mercado de Natal no trecho em frente à igreja) até a Rue de Buci, cheia de floriculturas e terraços de café. Depois, os cantos mais escondidos: a Place de Furstenberg, uma pracinha minúscula atrás da igreja com um único lampião no meio, favorita de fotógrafos; a Rue Jacob e a Rue Bonaparte, com galerias de arte e antiquários; e a Cour du Commerce Saint-André, passagem coberta de pedras com um pedaço preservado da antiga muralha de Paris embutido na parede de um dos cafés.",
+          imperdivelTitulo: "Clássicos e cantos escondidos de Saint-Germain",
+          imperdivel: [
+            "Église de Saint-Germain-des-Prés, Café de Flore e Les Deux Magots: o trio clássico do bairro, lado a lado na mesma praça.",
+            "Boulevard Saint-Germain e Rue de Buci: o eixo principal e a rua de cafés e floriculturas.",
+            "Place de Furstenberg: a pracinha mais fotografada do bairro, a poucos passos da igreja, quase sempre vazia.",
+            "Rue Jacob e Rue Bonaparte: galerias de arte, antiquários e a livraria La Hune.",
+            "Cour du Commerce Saint-André: passagem coberta entre a Rue Saint-André des Arts e o Boulevard Saint-Germain, com um pedaço da muralha medieval na parede de um dos cafés."
+          ],
+          mapa: "Église de Saint-Germain-des-Prés, Paris",
+          trajeto: { modo: "metro", linha: "7, 4", texto: "Do Adagio até Saint-Germain: na estação Place d'Italie, linha 7 (direção Mairie de Saint-Ouen) até Châtelet, baldeação para a linha 4 (direção Mairie de Montrouge) até Saint-Germain-des-Prés. Cerca de 25 minutos." }
         },
         {
-          hora: "12h",
+          hora: "14h30",
+          titulo: "Almoço: Le Relais de l'Entrecôte",
+          sub: "20 Rue Saint-Benoît, 75006 Paris",
+          texto: "A casa clássica do prato único: entrecôte com molho da casa (receita em segredo) e fritas com refil à vontade, sem cardápio para escolher, só o ponto da carne. Nota 4,2 com mais de 8.700 avaliações. Aos domingos funciona das 12h às 15h e das 18h30 às 23h.",
+          dica: "A cozinha fecha às 15h e só reabre às 18h30: vale terminar a caminhada por perto da Cour du Commerce Saint-André (a 5 minutos a pé do restaurante) para chegar com folga. Não aceita reserva: costuma ter fila, mas ela anda rápido. Pedir a carne ao ponto puxado para mal passado, que é como a casa calibra o sabor do molho.",
+          mapa: "Le Relais de l'Entrecôte, 20 Rue Saint-Benoît, Paris",
+          trajeto: { modo: "pe", texto: "Da Cour du Commerce Saint-André até o restaurante, cerca de 5 minutos a pé." }
+        },
+        {
+          hora: "16h",
+          titulo: "Printemps Haussmann",
+          sub: "64 Bd Haussmann, 75009 Paris",
+          texto: "Loja de departamento clássica de Paris, nota 4,7 com mais de 40 mil avaliações. Aos domingos abre das 11h às 20h. A cúpula de vidro do prédio histórico fica no último andar, de acesso gratuito, com a árvore de Natal gigante na época.",
+          dica: "Subir até o último andar pela vista e pela cúpula, sem precisar comprar nada.",
+          mapa: "Printemps Haussmann, 64 Bd Haussmann, Paris",
+          trajeto: { modo: "metro", linha: "4, 7", texto: "Do restaurante até a Printemps: a pé até Saint-Germain-des-Prés, linha 4 (direção Porte de Clignancourt) até Châtelet, baldeação para a linha 7 (direção Mairie de Saint-Ouen) até Chaussée d'Antin-La Fayette. Cerca de 30 minutos no total." }
+        },
+        {
+          hora: "17h",
           titulo: "Galeries Lafayette Haussmann",
           sub: "40 Bd Haussmann, 75009 Paris",
           texto: "A rival histórica da Printemps, do outro lado da rua. Nota 4,5 com quase 99 mil avaliações. Aos domingos abre das 11h às 20h. A cúpula Art Nouveau de vidro colorido fica no andar térreo do prédio principal, e o terraço no último andar tem vista livre e gratuita para os telhados de Paris e para a Torre Eiffel ao longe. Na época de Natal, a árvore gigante suspensa embaixo da cúpula é o maior cartão-postal da loja.",
@@ -1248,42 +1272,17 @@ const ROTEIRO = {
           trajeto: { modo: "pe", texto: "Da Printemps até a Lafayette, atravessando o Boulevard Haussmann, cerca de 3 minutos a pé." }
         },
         {
-          hora: "13h15",
-          titulo: "Almoço: Le Relais de l'Entrecôte",
-          sub: "20 Rue Saint-Benoît, 75006 Paris",
-          texto: "A casa clássica do prato único: entrecôte com molho da casa (receita em segredo) e fritas com refil à vontade, sem cardápio para escolher, só o ponto da carne. Nota 4,2 com mais de 8.700 avaliações. Aos domingos funciona das 12h às 15h e das 18h30 às 23h.",
-          dica: "Não aceita reserva para poucas pessoas: costuma ter fila, mas ela anda rápido. Pedir a carne ao ponto puxado para mal passado, que é como a casa calibra o sabor do molho.",
-          mapa: "Le Relais de l'Entrecôte, 20 Rue Saint-Benoît, Paris",
-          trajeto: { modo: "metro", linha: "7, 4", texto: "Da Lafayette até Saint-Germain: na estação Chaussée d'Antin-La Fayette, linha 7 (direção Mairie d'Ivry) até Châtelet, baldeação para a linha 4 (direção Mairie de Montrouge) até Saint-Germain-des-Prés. Dali, poucos minutos a pé. Cerca de 30 minutos no total." }
-        },
-        {
-          hora: "15h",
-          titulo: "Saint-Germain-des-Prés a pé",
-          texto: "Depois do almoço, a caminhada completa pelo bairro, já que ontem não sobrou tempo pra ela: os clássicos e os cantos menos óbvios juntos. Começa na própria Église de Saint-Germain-des-Prés, a igreja mais antiga de Paris, com o Café de Flore e o Les Deux Magots lado a lado na praça da frente. Dali, descer o Boulevard Saint-Germain (que tem o mercado de Natal no trecho em frente à igreja) até a Rue de Buci, cheia de floriculturas e terraços de café. Depois, os cantos mais escondidos: a Place de Furstenberg, uma pracinha minúscula atrás da igreja com um único lampião no meio, favorita de fotógrafos; a Rue Jacob e a Rue Bonaparte, com galerias de arte e antiquários; a Cour du Commerce Saint-André, passagem coberta de pedras com um pedaço preservado da antiga muralha de Paris embutido na parede de um dos cafés; e por fim a Église Saint-Sulpice, a segunda maior igreja de Paris, com a praça e a fonte na frente.",
-          imperdivelTitulo: "Clássicos e cantos escondidos de Saint-Germain",
-          imperdivel: [
-            "Église de Saint-Germain-des-Prés, Café de Flore e Les Deux Magots: o trio clássico do bairro, lado a lado na mesma praça.",
-            "Boulevard Saint-Germain e Rue de Buci: o eixo principal e a rua de cafés e floriculturas.",
-            "Place de Furstenberg: a pracinha mais fotografada do bairro, a poucos passos da igreja, quase sempre vazia.",
-            "Rue Jacob e Rue Bonaparte: galerias de arte, antiquários e a livraria La Hune.",
-            "Cour du Commerce Saint-André: passagem coberta entre a Rue Saint-André des Arts e o Boulevard Saint-Germain, com um pedaço da muralha medieval na parede de um dos cafés.",
-            "Église Saint-Sulpice: a segunda maior igreja de Paris, com a praça e a fonte na frente."
-          ],
-          mapa: "Église de Saint-Germain-des-Prés, Paris",
-          trajeto: { modo: "pe", texto: "Do restaurante até a igreja, cerca de 2 minutos a pé." }
-        },
-        {
           hora: "19h",
           titulo: "Sobremesa: Chez Janou",
           sub: "2 Rue Roger Verlomme, 75003 Paris",
           texto: "A mousse de chocolate servida numa panela enorme e repetida à vontade, o prato mais pedido da casa. Nota 4,3 com mais de 9.500 avaliações. Funciona direto das 8h30 até 2h da manhã, todos os dias.",
           dica: "Dá pra pedir só a sobremesa no balcão/bar, sem reservar mesa de jantar completo.",
           mapa: "Chez Janou, 2 Rue Roger Verlomme, Paris",
-          trajeto: { modo: "metro", linha: "4, 1", texto: "De Saint-Sulpice até o Marais: a pé até Saint-Germain-des-Prés, linha 4 (direção Porte de Clignancourt) até Châtelet, baldeação para a linha 1 (direção Château de Vincennes) até Saint-Paul. Dali, poucos minutos a pé. Cerca de 25 minutos no total." }
+          trajeto: { modo: "metro", linha: "7, 1", texto: "Da Lafayette até o Marais: na estação Chaussée d'Antin-La Fayette, linha 7 (direção Mairie d'Ivry) até Châtelet, baldeação para a linha 1 (direção Château de Vincennes) até Saint-Paul. Dali, poucos minutos a pé. Cerca de 25 minutos no total." }
         }
       ],
       seSobrarEnergia: "Arrumar as malas com calma essa noite, já que amanhã é dia de check-out e trem para Estrasburgo.",
-      seChover: "Dia pensado para a chuva: Printemps, Lafayette e o almoço são todos cobertos. A caminhada por Saint-Germain fica ao ar livre, mas tem cafés históricos para entrar a qualquer momento se a chuva apertar, e o Chez Janou no fim da tarde já é coberto."
+      seChover: "Se a chuva chegar antes do previsto, dá pra inverter de volta: Printemps e Lafayette primeiro (cobertas), guardando a caminhada por Saint-Germain para um intervalo sem chuva. O almoço e o Chez Janou são cobertos de qualquer forma."
     },    {
       titulo: "Paris → Estrasburgo",
       data: "segunda, 30/11",
