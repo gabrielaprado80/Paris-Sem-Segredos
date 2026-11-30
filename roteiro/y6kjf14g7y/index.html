@@ -1284,9 +1284,9 @@ const ROTEIRO = {
       seSobrarEnergia: "Arrumar as malas com calma essa noite, já que amanhã é dia de check-out e trem para Estrasburgo.",
       seChover: "Se a chuva chegar antes do previsto, dá pra inverter de volta: Printemps e Lafayette primeiro (cobertas), guardando a caminhada por Saint-Germain para um intervalo sem chuva. O almoço e o Chez Janou são cobertos de qualquer forma."
     },    {
-      titulo: "Paris → Estrasburgo",
+      titulo: "Paris → Estrasburgo: Grande Île, Petite France e mercados de Natal",
       data: "segunda, 30/11",
-      bairro: "Estrasburgo",
+      bairro: "Grande Île e Petite France",
       paradas: [
         {
           hora: "a confirmar",
@@ -1294,10 +1294,88 @@ const ROTEIRO = {
           texto: "Check-out do Adagio e trem até Estrasburgo (saindo de Paris Gare de l'Est, TGV direto, cerca de 1h50min)."
         },
         {
+          tipo: "refeicao",
+          hora: "13h30",
+          titulo: "Almoço",
+          nota: "Três opções de flammekueche (a tarte flambée alsaciana) e cozinha regional, em pontos diferentes do centro histórico. Escolher a mais perto de onde vocês estiverem.",
+          opcoes: [
+            { nome: "La Fignette Petite France", detalhe: "5 Rue de la Vignette · 4,6 estrelas com mais de 8.500 avaliações · já dentro da Petite France", preco: "€€" },
+            { nome: "Mama Bubbele", detalhe: "2 Quai des Bateliers · 4,5 estrelas com mais de 4.100 avaliações · flammekueche, opções vegetarianas", preco: "€€" },
+            { nome: "Au Vieux Strasbourg", detalhe: "5 Rue du Maroquin · 4,3 estrelas com mais de 3.000 avaliações · perto da Catedral, aberto direto das 12h às 22h", preco: "€€" }
+          ]
+        },
+        {
+          hora: "14h45",
+          titulo: "Catedral de Strasbourg e Maison Kammerzell",
+          texto: "A Cathédrale Notre-Dame de Strasbourg, gótica, com a fachada esculpida em detalhe e o relógio astronômico por dentro (o show das figuras automatizadas é só ao meio-dia, já passou, mas o mecanismo em si já vale a visita). Aberta das 12h45 às 17h45 hoje. Bem ao lado, a Maison Kammerzell, de 1427, a casa de madeira mais ornamentada da cidade e um dos símbolos mais fotografados de Strasbourg.",
+          dica: "Dá pra subir até a plataforma panorâmica da torre por €10, mas o acesso costuma fechar mais cedo que a igreja: perguntar na bilheteria assim que chegar se ainda dá tempo.",
+          mapa: "Cathédrale Notre-Dame de Strasbourg, Strasbourg",
+          trajeto: { modo: "pe", texto: "Do almoço até a Catedral, de 5 a 10 minutos a pé dependendo de qual opção escolherem." }
+        },
+        {
+          hora: "15h30",
+          titulo: "Place du Château e Palais Rohan",
+          texto: "A praça ao lado da Catedral, com o Palais Rohan, antigo palácio episcopal do século 18, hoje com três museus. Vale ver a fachada e o pátio interno, sem entrar nos museus para não perder tempo do resto do dia.",
+          mapa: "Palais Rohan, Strasbourg",
+          trajeto: { modo: "pe", texto: "Da Catedral até a Place du Château, menos de 2 minutos a pé." }
+        },
+        {
+          hora: "15h50",
+          titulo: "Rue Mercière e Place Gutenberg",
+          texto: "A Rue Mercière liga a Catedral à Place Gutenberg, uma praça renascentista com a estátua do inventor da imprensa e o prédio histórico da antiga Câmara do Comércio.",
+          mapa: "Place Gutenberg, Strasbourg",
+          trajeto: { modo: "pe", texto: "Da Place du Château pela Rue Mercière até a Place Gutenberg, cerca de 5 minutos a pé." }
+        },
+        {
+          hora: "16h15",
+          titulo: "Petite France a pé",
+          texto: "O bairro mais fotogênico de Strasbourg, antigo bairro dos curtumes e tintureiros, com casas de enxaimel inclinadas sobre os canais. Seguir pela Rue des Dentelles até a Rue du Bain-aux-Plantes, a rua mais clássica do bairro, e depois descer até o Quai de la Petite France, de frente para a água.",
+          imperdivelTitulo: "Pontos da Petite France",
+          imperdivel: [
+            "Rue du Bain-aux-Plantes: a rua mais fotografada do bairro, com as casas de enxaimel mais antigas.",
+            "Quai de la Petite France: a vista clássica das casas refletidas no canal.",
+            "Place Benjamin Zix: pracinha pequena de frente para o canal, boa para uma pausa."
+          ],
+          mapa: "Rue du Bain-aux-Plantes, Strasbourg",
+          trajeto: { modo: "pe", texto: "Da Place Gutenberg pela Rue des Grandes Arcades e a Rue des Dentelles até a Petite France, cerca de 10 minutos a pé." }
+        },
+        {
+          hora: "16h50",
+          titulo: "Ponts Couverts e Barrage Vauban",
+          texto: "As três torres medievais e as pontes cobertas que protegiam a entrada da cidade pelo rio, hoje sem o telhado original mas ainda de pé. Do alto do Barrage Vauban, um terraço gratuito e aberto até mais tarde, a vista cobre as quatro torres, os canais e os telhados da Petite France ao fundo. Bom horário para pegar o pôr do sol, que em Estrasburgo nessa época do ano é por volta das 17h.",
+          mapa: "Barrage Vauban, Strasbourg",
+          trajeto: { modo: "pe", texto: "Do Quai de la Petite France até o Barrage Vauban, cerca de 5 minutos a pé." }
+        },
+        {
+          hora: "17h30",
+          titulo: "Place Kléber",
+          texto: "A praça central da cidade, com o Grand Sapin, o abeto de Natal de 30 metros, decorado e iluminado, o símbolo da Capitale de Noël. O mercado de Natal toma toda a praça ao redor.",
+          mapa: "Place Kléber, Strasbourg",
+          trajeto: { modo: "pe", texto: "Do Barrage Vauban até a Place Kléber, cerca de 15 minutos a pé." }
+        },
+        {
+          hora: "18h",
+          titulo: "Place Broglie",
+          texto: "O Christkindelsmärik histórico, o mercado de Natal mais antigo da França, com as barracas de artesanato e vinho quente na praça mais elegante da cidade, de frente para a antiga Prefeitura.",
+          mapa: "Place Broglie, Strasbourg",
+          trajeto: { modo: "pe", texto: "Da Place Kléber até a Place Broglie, cerca de 5 minutos a pé pela Rue de la Mésange." }
+        },
+        {
+          tipo: "refeicao",
+          hora: "19h30",
+          titulo: "Jantar",
+          nota: "Três winstubs clássicas (as tabernas alsacianas) para choucroute, baeckeoffe ou joelho de porco, todas na Grande Île.",
+          opcoes: [
+            { nome: "Winstub Le Zehnerglock", detalhe: "4 Rue du Vieil-Hôpital · 4,6 estrelas com quase 1.900 avaliações · joelho de porco com chucrute", preco: "€€" },
+            { nome: "Winstub Le Clou", detalhe: "3 Rue du Chaudron · 4,4 estrelas com mais de 2.800 avaliações · baeckeoffe e pratos do dia", preco: "€€" },
+            { nome: "Winstub La Vieille Enseigne", detalhe: "9 Rue des Tonneliers · 4,6 estrelas com 456 avaliações · carta de vinhos alsacianos", preco: "€€" }
+          ]
+        },
+        {
           hora: "noite",
-          titulo: "Primeira noite no mercado de Natal",
-          texto: "Capitale de Noël: o abeto gigante de 30 metros na Place Kléber, e os mercados nas praças da Catedral, Place du Château e Place Broglie (o Christkindelsmärik histórico).",
-          mapa: "Place Kléber, Strasbourg"
+          titulo: "Mercados de Natal à noite",
+          texto: "Depois do jantar, voltar para andar pelos mercados já iluminados: a Place de la Cathédrale, a Place du Château e de novo a Place Kléber, cada uma com sua decoração própria. Bom momento para o vinho quente (vin chaud) numa das barracas.",
+          mapa: "Place de la Cathédrale, Strasbourg"
         }
       ]
     },
