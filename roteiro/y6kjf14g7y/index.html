@@ -1390,21 +1390,71 @@ const ROTEIRO = {
           texto: "Mesmo hotel em Estrasburgo as duas noites, sem trocar de hospedagem. TER Alsace direto, cerca de 30 a 35 minutos."
         },
         {
-          hora: "dia",
-          titulo: "Petite Venise",
-          texto: "O bairro mais fotogênico de Colmar, casas coloridas e canais, com o mercado de Natal infantil (carrossel de madeira, caixa de correio do Père Noël).",
-          mapa: "Petite Venise, Colmar"
+          tipo: "refeicao",
+          hora: "13h15",
+          titulo: "Almoço",
+          nota: "Três winstubs/casas de flammekueche no centro histórico, a poucos minutos da estação.",
+          opcoes: [
+            { nome: "La Stub", detalhe: "72 Grand Rue · 4,6 estrelas com mais de 2.300 avaliações · especializada em tarte flambée, vários sabores", preco: "€" },
+            { nome: "Wistub Brenner", detalhe: "1 Rue Turenne · 4,3 estrelas com mais de 2.500 avaliações · ao lado da Petite Venise, cozinha alsaciana completa", preco: "€€" },
+            { nome: "Le Flamm's", detalhe: "4 Rue des Serruriers · 4,1 estrelas com quase 1.000 avaliações · choucroute e tarte flambée, porções grandes", preco: "€€" }
+          ],
+          trajeto: { modo: "pe", texto: "Da estação de Colmar até o centro histórico, cerca de 15 a 20 minutos a pé." }
         },
         {
-          hora: "tarde",
+          hora: "14h30",
+          titulo: "Maison Pfister",
+          sub: "11 Rue des Marchands",
+          texto: "A casa renascentista mais famosa de Colmar, de 1537, com a fachada pintada, as varandas de madeira esculpida e a torre octogonal. É só olhar de fora, mas é o ponto mais fotografado da cidade, na mesma rua onde Hayao Miyazaki se inspirou para desenhar o castelo de 'O Castelo Animado'.",
+          mapa: "Maison Pfister, 11 Rue des Marchands, Colmar"
+        },
+        {
+          hora: "15h",
+          titulo: "Petite Venise",
+          texto: "O bairro mais fotogênico de Colmar, casas coloridas de enxaimel debruçadas sobre o canal da Lauch, com o mercado de Natal infantil (carrossel de madeira, caixa de correio do Père Noël). Dá pra ver tudo a pé pela Rue de la Poissonnerie e a Rue Turenne, de ponte em ponte.",
+          mapa: "Petite Venise, Colmar",
+          trajeto: { modo: "pe", texto: "Da Maison Pfister até a Petite Venise, cerca de 5 minutos a pé." }
+        },
+        {
+          hora: "15h45",
+          titulo: "Église des Dominicains e Place des Dominicains",
+          texto: "Igreja gótica do século 13, famosa por abrigar o quadro 'A Virgem na Roseira' de Martin Schongauer. A praça ao redor também vira mercado de Natal.",
+          mapa: "Église des Dominicains, Colmar"
+        },
+        {
+          hora: "16h15",
           titulo: "Place de l'Ancienne Douane",
-          texto: "Em volta do Koïfhus (antiga alfândega do século XV) e da fonte Schwendi, com o Marché Gourmand, concentração de barracas de comida.",
+          texto: "Em volta do Koïfhus (antiga alfândega do século XV) e da fonte Schwendi, com o Marché Gourmand, concentração de barracas de comida, e a praça mais fotografada de Colmar à noite, quando as luzes do mercado acendem.",
           mapa: "Place de l'Ancienne Douane, Colmar"
         },
         {
+          hora: "17h",
+          titulo: "Rue des Têtes e Collégiale Saint-Martin",
+          texto: "A Rue des Têtes leva até a Maison des Têtes, fachada coberta de mais de cem máscaras esculpidas. Dali, a Collégiale Saint-Martin, a igreja principal de Colmar, gótica, com as duas torres desiguais características da cidade.",
+          mapa: "Collégiale Saint-Martin, Colmar"
+        },
+        {
+          hora: "17h45",
+          titulo: "Mercados de Natal iluminados",
+          texto: "Com o escurecer, voltar para andar pelos mercados já com as luzes acesas, entre a Place Jeanne d'Arc, a Place de l'Ancienne Douane e a Petite Venise. Bom momento para o vinho quente numa das barracas.",
+          mapa: "Place Jeanne d'Arc, Colmar"
+        },
+        {
+          tipo: "refeicao",
+          hora: "18h30",
+          titulo: "Jantar",
+          nota: "Três opções de cozinha alsaciana completa, para fechar o dia antes de voltar pra estação.",
+          opcoes: [
+            { nome: "Restaurant La Soif", detalhe: "17 Rue des Marchands · 4,7 estrelas com mais de 2.200 avaliações · tarte flambée e pratos alsacianos, costuma ter fila", preco: "€" },
+            { nome: "Winstub au Cygne", detalhe: "15 Rue Edouard Richard · 4,5 estrelas com 669 avaliações · escargots e pratos tradicionais", preco: "€€" },
+            { nome: "WISTUB BRENNER", detalhe: "1 Rue Turenne · 4,3 estrelas com mais de 2.500 avaliações · foie gras e choucroute, perto da Petite Venise", preco: "€€" }
+          ]
+        },
+        {
           hora: "noite",
-          titulo: "Volta a Estrasburgo",
-          texto: "Trem de volta ainda a tempo de aproveitar o mercado de Estrasburgo iluminado à noite."
+          titulo: "Trem de volta a Estrasburgo",
+          texto: "Voltar pra estação de Colmar com folga para pegar o trem de volta por volta das 20h. Os TER saem com frequência (a cada 30 a 60 minutos), então vale conferir o painel de partidas assim que chegar na estação.",
+          mapa: "Gare de Colmar, Colmar"
         }
       ]
     },
