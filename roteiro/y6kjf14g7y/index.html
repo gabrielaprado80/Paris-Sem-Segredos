@@ -1490,30 +1490,6 @@ const ROTEIRO = {
           trajeto: { modo: "pe", texto: "Do hotel até a Place de la Constitution, cerca de 10 minutos a pé." }
         },
         {
-          hora: "16h20",
-          titulo: "Chemin de la Corniche",
-          texto: "A caminhada ao ar livre com vista pro vale do Grund, chamada de 'a varanda mais bonita da Europa'. Acesso livre, sem ingresso.",
-          imperdivelTitulo: "O que ver no caminho",
-          imperdivel: ["A vista panorâmica do alto da muralha sobre o Grund", "O contraste das casas antigas com o rio Alzette"],
-          mapa: "Chemin de la Corniche, Luxembourg City",
-          trajeto: { modo: "pe", texto: "Da Place de la Constitution até o início da Corniche, cerca de 10 minutos a pé." }
-        },
-        {
-          hora: "16h50",
-          titulo: "Rocher du Bock",
-          texto: "O penhasco onde a cidade nasceu, com as ruínas do antigo castelo medieval e vista dos dois lados do vale. A parte de cima é livre, sem ingresso. A bilheteria das Casemates du Bock (as galerias escavadas na rocha) já fecha às 14h45, então a parte coberta por ingresso fica para amanhã de manhã.",
-          mapa: "Rocher du Bock, Luxembourg City",
-          trajeto: { modo: "pe", texto: "Da Corniche até o Rocher du Bock, cerca de 5 minutos a pé." }
-        },
-        {
-          hora: "17h10",
-          titulo: "Ascenseur Panoramique do Pfaffenthal",
-          texto: "Um elevador panorâmico de vidro, gratuito, que desce da Ville Haute até o bairro do Pfaffenthal, na parte baixa perto do rio. A plataforma de observação no topo tem piso de vidro e vista aberta do vale do Alzette. Funciona até a 1h da manhã.",
-          dica: "Descer, andar um pouco pela margem do rio no Pfaffenthal (fica bonito com as luzes já acesas) e voltar de elevador, sem precisar descer escadas.",
-          mapa: "Ascenseur Panoramique du Pfaffenthal, Luxembourg City",
-          trajeto: { modo: "pe", texto: "Do Rocher du Bock até o elevador, cerca de 8 minutos a pé." }
-        },
-        {
           hora: "noite",
           titulo: "Wantermaart, na Place de la Constitution",
           texto: "O maior dos mercados de Natal da cidade, parte do festival Winterlights: a roda-gigante (grande-roue), a pirâmide gigante, a lagarta (chenille) e a árvore de Natal principal da Wantermaart. Como vocês já passam pela Place de la Constitution hoje de tarde pela vista, dá pra voltar lá à noite com tudo iluminado e aproveitar as atrações.",
@@ -1528,17 +1504,47 @@ const ROTEIRO = {
       bairro: "Ville Haute",
       paradas: [
         {
-          hora: "manhã",
+          hora: "10h45",
           titulo: "Casemates du Bock",
           texto: "Túneis escavados na rocha, Patrimônio Mundial da UNESCO, boa parte coberta, então é a prioridade da manhã com a chuva prevista. Funciona das 10h45 às 14h45, com visita guiada e horário reduzido no inverno. Melhor chegar cedo, já que fecha ainda de tarde.",
           ingresso: { texto: "Comprar na bilheteria local, não costuma ter fila fora de alta temporada" },
           mapa: "Casemates du Bock, Luxembourg City"
         },
         {
-          hora: "meio-dia",
+          hora: "12h",
           titulo: "Cathédrale Notre-Dame de Luxembourg",
           texto: "A única catedral do país, gótica tardia com toques renascentistas, entrada gratuita. Boa opção coberta para o resto da chuva, com vitrais e detalhes esculpidos na fachada e no interior.",
           mapa: "Cathédrale Notre-Dame of Luxembourg, Luxembourg City"
+        },
+        {
+          tipo: "refeicao",
+          hora: "12h45",
+          titulo: "Almoço",
+          nota: "Três opções no centro, todas a poucos minutos da Catedral.",
+          opcoes: [
+            { nome: "Ambrosia Restaurant", detalhe: "10 Rue Notre Dame · 4,5 estrelas com mais de 1.300 avaliações · grego, feta assada e grelhados", preco: "€€" },
+            { nome: "L'Hêtre Beim Musée", detalhe: "24 Rue du St Esprit · 4,4 estrelas com 309 avaliações · francesa, ao lado do Lëtzebuerg City Museum", preco: "€€€" },
+            { nome: "The SpoT", detalhe: "25 Rue Notre Dame · 4,6 estrelas com 870 avaliações · hambúrgueres, ambiente informal e rápido", preco: "€€" }
+          ]
+        },
+        {
+          hora: "14h",
+          titulo: "Chemin de la Corniche, Rocher du Bock e elevador do Pfaffenthal",
+          texto: "Os passeios ao ar livre que ficaram de ontem: a Corniche (a 'varanda mais bonita da Europa', vista do Grund), o Rocher du Bock (ruínas do castelo medieval, parte de cima livre e sem ingresso) e, por fim, o elevador panorâmico do Pfaffenthal, gratuito, com a plataforma de vidro no topo. Se a chuva apertar, é rápido de fazer com um guarda-chuva, e o elevador em si é coberto.",
+          imperdivelTitulo: "Ordem sugerida",
+          imperdivel: [
+            "Chemin de la Corniche: vista panorâmica do alto da muralha sobre o Grund.",
+            "Rocher du Bock: as ruínas e a vista dos dois lados do vale.",
+            "Ascenseur Panoramique do Pfaffenthal: desce até o rio com piso de vidro na plataforma de observação."
+          ],
+          mapa: "Chemin de la Corniche, Luxembourg City"
+        },
+        {
+          hora: "15h30",
+          titulo: "Volta de bonde pela Linha 1 (Luxtram)",
+          texto: "Luxemburgo tem uma única linha de bonde, a Linha 1, com 24 paradas ao longo de 16 km, do Findel (aeroporto) até o Stadion, e é totalmente gratuita, inclusive para turistas. O trecho mais bonito é entre Luxexpo e Hamilius, no Kirchberg: passa pela Philharmonie, pelo Parlamento Europeu e atravessa o Pont Rouge (Rout Bréck), uma ponte vermelha suspensa sobre o vale do Alzette com a vista mais famosa da linha inteira.",
+          dica: "Embarcar na parada Hamilius (no centro) sentido Luxexpo, descer lá no fim da linha do Kirchberg pra ver a Philharmonie de perto, e voltar no mesmo bonde ou no próximo. Com chuva, é um jeito de aproveitar o resto da tarde secos e ainda ver a cidade em movimento.",
+          mapa: "Hamilius, Luxembourg City"
         },
         {
           hora: "noite",
