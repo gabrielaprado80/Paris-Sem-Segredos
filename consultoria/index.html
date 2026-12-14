@@ -222,6 +222,46 @@
     .hero-stats{grid-template-columns:repeat(2,1fr);gap:20px 0;margin-top:30px}
     .hero-stats .stat:nth-child(2n){border-right:none}
   }
+
+  /* ---- comparativo, quiz, ancoras, CTA fixo ---- */
+  .cmp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:30px;border-radius:16px;box-shadow:0 8px 30px -12px rgba(30,42,71,.25)}
+  .cmp{width:100%;min-width:620px;border-collapse:collapse;background:#fff;font-family:'Mulish',sans-serif;font-size:15px;color:#2A2418}
+  .cmp th,.cmp td{padding:15px 18px;text-align:left;vertical-align:top;border-bottom:1px solid rgba(30,42,71,.1);line-height:1.5}
+  .cmp thead th{background:#1E2A47;color:#F5EEE0;font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:700;border-bottom:0}
+  .cmp tbody th{width:20%;font-weight:800;color:#1E2A47;background:#F5EEE0;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+  .cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:0}
+  .cmp small{display:block;color:#6B5F4D;font-size:13px;margin-top:3px}
+  .cmp-cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+  .cmp-cta .btn{margin:0}
+  .anchors{background:#F5EEE0;border-bottom:1px solid rgba(30,42,71,.12);padding:12px 0;text-align:center}
+  .anchors a{display:inline-block;margin:4px 8px;font-family:'Mulish',sans-serif;font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#1E2A47;text-decoration:none;border-bottom:2px solid #D7A94B;padding-bottom:2px}
+  .quiz{max-width:640px;margin:34px auto 0;background:#fff;border-radius:18px;padding:30px 28px;box-shadow:0 10px 36px -14px rgba(30,42,71,.3);text-align:left;color:#2A2418}
+  .quiz .q-step{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#8A6420;margin-bottom:8px}
+  .quiz .q-title{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:#1E2A47;line-height:1.2;margin-bottom:18px}
+  .quiz .q-opt{display:block;width:100%;text-align:left;margin:0 0 10px;padding:14px 16px;border:1.5px solid rgba(30,42,71,.2);background:#FBF7EF;border-radius:12px;font-family:'Mulish',sans-serif;font-size:16px;font-weight:600;color:#1E2A47;cursor:pointer}
+  .quiz .q-opt:hover,.quiz .q-opt:focus-visible{border-color:#B4862E;background:#F5EEE0;outline:none}
+  .quiz .q-res p{font-size:16px;line-height:1.6;color:#4B3232;margin-bottom:18px}
+  .quiz .q-res .btn{margin:0 0 10px}
+  .quiz .q-again{background:none;border:0;color:#6B5F4D;text-decoration:underline;font-family:'Mulish',sans-serif;font-size:14px;cursor:pointer;padding:6px 0}
+  .sticky-cta{display:none}
+  @media(max-width:880px){
+    .sticky-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;justify-content:center;align-items:center;gap:8px;background:#1E2A47;color:#F5EEE0;border:1px solid #D7A94B;border-radius:999px;padding:12px 18px;font-family:'Mulish',sans-serif;font-weight:800;font-size:14.5px;text-decoration:none;box-shadow:0 8px 24px -6px rgba(0,0,0,.45);transform:translateY(150%);opacity:0;transition:transform .25s,opacity .25s}
+    .sticky-cta.show{transform:none;opacity:1}
+    .sticky-cta b{color:#E9C46A}
+    body{padding-bottom:0}
+  }
+  @media(max-width:640px){.quiz{padding:24px 18px}.quiz .q-title{font-size:25px}.cmp{font-size:14px}.cmp th,.cmp td{padding:12px}}
+  @media(max-width:640px){
+    .cmp-wrap{overflow:visible;box-shadow:none;border-radius:0}
+    .cmp,.cmp tbody,.cmp tr,.cmp th,.cmp td{display:block;min-width:0;width:100%}
+    .cmp thead{display:none}
+    .cmp{background:transparent}
+    .cmp tbody tr{background:#fff;border-radius:14px;margin-bottom:14px;overflow:hidden;box-shadow:0 6px 22px -12px rgba(30,42,71,.3)}
+    .cmp tbody th{width:100%;padding:10px 14px}
+    .cmp td{border-bottom:1px solid rgba(30,42,71,.08)}
+    .cmp td:last-child{border-bottom:0}
+    .cmp td::before{content:attr(data-label);display:block;font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#8A6420;margin-bottom:4px}
+  }
 </style>
 </head>
 <body>
@@ -267,6 +307,7 @@
 </section>
 
 <!-- ===== SITUAÇÕES ===== -->
+<div class="anchors"><a href="#comparar">Guia ou consultoria</a><a href="#investimento">Preço</a><a href="/demo-roteiro/">Ver exemplo</a><a href="#faq">Dúvidas</a></div>
 <section class="light on-cream grain">
   <div class="glow" style="background:radial-gradient(circle,rgba(217,169,75,.5),transparent 70%);width:420px;height:420px;top:-120px;left:50%;transform:translateX(-50%);opacity:.32"></div>
   <div class="paris-bg">
@@ -466,6 +507,26 @@
 </section>
 
 <!-- ===== OFERTA ===== -->
+<section class="light on-cream grain" id="comparar">
+  <div class="wrap layer">
+    <div class="center">
+      <div class="kicker">Guia ou consultoria?</div>
+      <h2>Compare os dois, <em>lado a lado</em></h2>
+      <p class="lead">O guia dá o mapa para você montar a viagem. A consultoria é o roteiro já montado por mim, para as suas datas e o seu grupo.</p>
+    </div>
+    <div class="cmp-wrap"><table class="cmp">
+      <thead><tr><th scope="col"><span style="opacity:.0">.</span></th><th scope="col">Guia completo</th><th scope="col">Consultoria personalizada</th></tr></thead>
+      <tbody>
+      <tr><th scope="row">Preço</th><td data-label="Guia completo"><b>R$67</b><small>Pix, cartão (até 3x) ou boleto</small></td><td data-label="Consultoria"><b>R$277 no Pix</b> ou <b>R$357 no cartão</b><small>cartão à vista ou em até 6x</small></td></tr>
+      <tr><th scope="row">Formato</th><td data-label="Guia completo">E-book em PDF com 10 capítulos e mais de 280 páginas, com os roteiros prontos e os bate-voltas</td><td data-label="Consultoria">Site interativo feito só para a sua viagem, mais PDF para consultar offline</td></tr>
+      <tr><th scope="row">Prazo</th><td data-label="Guia completo">Acesso imediato após a confirmação do pagamento</td><td data-label="Consultoria">Até 5 dias úteis depois que eu receber o formulário preenchido<small>ideal contratar com pelo menos 30 dias de antecedência</small></td></tr>
+      <tr><th scope="row">Suporte</th><td data-label="Guia completo">Material de consulta para você usar no seu ritmo</td><td data-label="Consultoria">Rodada de ajustes inclusa: 10 dias para pedir mudanças em uma mensagem consolidada, com retorno em 3 dias úteis</td></tr>
+      <tr><th scope="row">Personalização</th><td data-label="Guia completo">Roteiros prontos de 1, 3, 5 e 7 dias para você adaptar</td><td data-label="Consultoria">Montado para as suas datas, o seu grupo e o seu perfil, com preço único para o grupo inteiro</td></tr>
+      <tr><th scope="row">Garantia</th><td data-label="Guia completo">7 dias, com 100% do valor de volta</td><td data-label="Consultoria">7 dias a partir da compra; a desistência precisa ser avisada antes de a produção começar</td></tr>
+      </tbody></table></div>
+    <div class="cmp-cta"><a href="/guia" class="btn">Conhecer o guia</a><a href="#investimento" class="btn">Quero a consultoria</a></div>
+  </div>
+</section>
 <section class="offer on-navy grain" id="investimento">
   <div class="glow"></div>
   <div class="paris-bg">
@@ -491,7 +552,7 @@
           <div class="li"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></span> Endereços, trajetos e como chegar em cada lugar</div>
           <div class="li"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></span> Sugestões de onde comer perto de cada parada</div>
           <div class="li"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></span> Mala, documentação e checklist de embarque</div>
-          <div class="li"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></span> Material autoral com mais de 100 páginas sobre Paris</div>
+          <div class="li"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></span> Bônus de consulta com mais de 100 páginas (à parte do guia completo, que tem mais de 280)</div>
           <div class="li"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></span> Site interativo com o roteiro, do embarque até a volta</div>
           <div class="li"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></span> Entrega em até 5 dias úteis e uma rodada de ajustes</div>
           <div class="li"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></span> Suporte no WhatsApp durante toda a produção</div>
@@ -521,7 +582,7 @@
 </section>
 
 <!-- ===== FAQ ===== -->
-<section class="light on-cream grain">
+<section class="light on-cream grain" id="faq">
   <div class="wrap layer">
     <div class="center">
       <div class="kicker">Ainda com dúvida?</div>
@@ -531,10 +592,15 @@
       <details class="qa" open><summary>Ainda não comprei voo nem hotel. Funciona assim mesmo? <span class="pl">+</span></summary><div class="ans">Funciona, e é ótimo começar por aí. O formulário tem um caminho para quem está do zero, e o roteiro já vem com indicação de bairro para se hospedar, quantos dias fazem sentido e como distribuir a viagem. Quando você fechar voo e hotel, é só me avisar: atualizo sem custo dentro de uma rodada de atualização inclusa.</div></details>
       <details class="qa"><summary>Com quanta antecedência preciso contratar? <span class="pl">+</span></summary><div class="ans">O ideal é pelo menos 30 dias antes da viagem. Assim dá tempo de receber o roteiro, pedir ajustes e ainda comprar com calma os ingressos que precisam de reserva antecipada.</div></details>
       <details class="qa"><summary>O preço muda se formos mais pessoas ou mais dias? <span class="pl">+</span></summary><div class="ans">Não. O valor é único e cobre o grupo inteiro e todos os dias da viagem em Paris.</div></details>
-      <details class="qa"><summary>Serve para outras cidades da França ou da Europa? <span class="pl">+</span></summary><div class="ans">A consultoria cobre Paris e os bate-voltas que saem de Paris, como Versailles, Giverny, Disneyland Paris e Mont-Saint-Michel. Outras cidades não entram no escopo.</div></details>
+      <details class="qa"><summary>Serve para outras cidades da França ou da Europa? <span class="pl">+</span></summary><div class="ans">O roteiro cobre Paris e os bate-voltas que saem de Paris, como Versailles, Giverny, Disneyland Paris e Mont-Saint-Michel. Se a sua viagem incluir outras cidades, dá para adicionar o item opcional Destino Extra direto no checkout: 1 destino por R$67, 2 por R$127, 3 por R$187 ou 4 por R$247 (Londres, Roma, Florença, Milão, Veneza, Verona, Costa Amalfitana, Nápoles, Pompeia, Amsterdã, Bruxelas e Bruges).</div></details>
       <details class="qa"><summary>Como recebo o roteiro? <span class="pl">+</span></summary><div class="ans">Em um site interativo feito só para a sua viagem e também em PDF, enviados por e-mail e por WhatsApp. O PDF funciona offline no celular, então você consegue consultar em Paris mesmo sem internet.</div></details>
       <details class="qa"><summary>Preciso comprar o guia Paris Sem Segredos também? <span class="pl">+</span></summary><div class="ans">Não. A consultoria é completa por si só. O guia é a opção para quem prefere planejar sozinho e pagar menos.</div></details>
       <details class="qa"><summary>E se eu mudar de ideia depois de comprar? <span class="pl">+</span></summary><div class="ans">Você tem 7 dias de arrependimento a partir da compra, e a desistência precisa ser comunicada antes de a produção começar. Depois da entrega, a rodada de ajustes inclusa é o caminho para deixar tudo do jeito que você quer.</div></details>
+      <details class="qa"><summary>Posso pagar no boleto ou no Pix? <span class="pl">+</span></summary><div class="ans">No checkout você paga com cartão (à vista ou em até 6x) ou boleto; o Pix é feito direto comigo pelo WhatsApp, por R$277. O formulário só é enviado depois que o pagamento é confirmado, e no boleto isso depende da compensação bancária.</div></details>
+      <details class="qa"><summary>Viajo sozinha. Funciona para mim? <span class="pl">+</span></summary><div class="ans">Funciona. O roteiro é montado para o seu perfil, seja sozinha, em casal, em família ou em grupo, e o valor é o mesmo para qualquer tamanho de grupo.</div></details>
+      <details class="qa"><summary>Qual a diferença entre este material de 100+ páginas e o guia de 280+? <span class="pl">+</span></summary><div class="ans">O guia completo (R$67) tem mais de 280 páginas e é um produto à parte. O material de mais de 100 páginas é um bônus de consulta que acompanha a consultoria, além do seu roteiro personalizado.</div></details>
+      <details class="qa"><summary>E se eu quiser o reembolso? Posso confirmar a garantia antes de pagar? <span class="pl">+</span></summary><div class="ans">Pode. A garantia é de 7 dias a partir da compra, e a desistência precisa ser avisada antes de a produção do roteiro começar. A política completa, com forma e prazo do estorno, está em <a href="/reembolso">/reembolso</a>. Se preferir tirar dúvidas antes de pagar, me chame no WhatsApp.</div></details>
+      <details class="qa"><summary>Posso ver um exemplo antes de contratar? <span class="pl">+</span></summary><div class="ans">Pode: <a href="/demo-roteiro/">veja um roteiro de exemplo</a>, com dados fictícios e sem nenhum cliente real. O seu roteiro cobre a viagem inteira, com este mesmo nível de detalhe.</div></details>
     </div>
   </div>
 </section>
@@ -564,5 +630,14 @@
     <p style="margin-top:6px">Contato: <a href="mailto:parissemsegredos@gmail.com" style="color:var(--gold-2);text-decoration:none">parissemsegredos@gmail.com</a> · <a href="/" style="color:var(--gold-2);text-decoration:none">Voltar para o início</a></p>
   </div>
 </footer>
+<a class="sticky-cta" id="stickyCta" href="#investimento">Quero a consultoria · <b>R$277 no Pix</b></a>
+<script>
+(function(){var b=document.getElementById('stickyCta');if(!b)return;var hide=["investimento", "comparar"],vis={};
+function upd(){var any=false;for(var k in vis){if(vis[k])any=true}
+var past=window.scrollY>window.innerHeight*0.8;b.classList.toggle('show',past&&!any)}
+if('IntersectionObserver' in window){hide.forEach(function(id){var el=document.getElementById(id);if(!el)return;
+new IntersectionObserver(function(e){vis[id]=e[0].isIntersecting;upd()},{threshold:0.05}).observe(el)})}
+window.addEventListener('scroll',upd,{passive:true});upd()})();
+</script>
 </body>
 </html>
